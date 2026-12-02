@@ -1,0 +1,3 @@
+# Built app: attach it to a GitHub Release instead of committing it
+*.exe
+*.pdb
