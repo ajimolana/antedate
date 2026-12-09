@@ -1,16 +1,22 @@
 <p align="center">
-  <img src="docs/logo.png" alt="Antedate logo" width="128">
+  <img src="docs/logo.png" width="96" alt="Antedate icon">
 </p>
 
 <h1 align="center">Antedate</h1>
 
-<p align="center"><strong>Fix your photo and video file dates to match when they were taken.</strong></p>
+<p align="center">Fix your photo and video file dates to match when they were taken.</p>
+
+<p align="center">
+  <a href="https://github.com/ajimolana/antedate/releases/latest"><img src="https://img.shields.io/badge/Download_for_Windows-2b7de9?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc+PHBhdGggZmlsbD0nd2hpdGUnIGQ9J00wIDBoMTEuMnYxMS4ySDB6TTEyLjggMEgyNHYxMS4ySDEyLjh6TTAgMTIuOGgxMS4yVjI0SDB6TTEyLjggMTIuOEgyNFYyNEgxMi44eicvPjwvc3ZnPg==" height="36" alt="Download for Windows"></a>
+</p>
+
+<p align="center">
+  <img src="docs/screenshot.png" width="100%" alt="Antedate window listing photos with their current date, real date taken and how far off each one is">
+</p>
 
 A small Windows app that sets the **Date modified** of photos and videos to the date they were actually taken.
 
 When you copy photos from a phone or camera to a PC, Windows often gives them today's date. If you sort or group by Date modified in File Explorer, older photos then appear under **Today** instead of on the day they were taken. Antedate reads the real date stored inside each photo and puts it back on the file.
-
-![Antedate](docs/screenshot.png)
 
 ## Features
 
