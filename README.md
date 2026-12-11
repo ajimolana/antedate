@@ -4,7 +4,7 @@
 
 <h1 align="center">Antedate</h1>
 
-<p align="center">Fix your photo and video file dates to match when they were taken.</p>
+<p align="center">Fix your photo and video file dates on Windows to match when they were taken. Free and open source.</p>
 
 <p align="center">
   <a href="https://github.com/ajimolana/antedate/releases/latest"><img src="https://img.shields.io/badge/Download_for_Windows-2b7de9?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc+PHBhdGggZmlsbD0nd2hpdGUnIGQ9J00wIDBoMTEuMnYxMS4ySDB6TTEyLjggMEgyNHYxMS4ySDEyLjh6TTAgMTIuOGgxMS4yVjI0SDB6TTEyLjggMTIuOEgyNFYyNEgxMi44eicvPjwvc3ZnPg==" height="36" alt="Download for Windows"></a>
@@ -127,6 +127,10 @@ docs/logo.png          Logo used in this README
 docs/screenshot.png    Screenshot used in this README
 build.bat              Build script
 ```
+
+## Author
+
+Made by [Maulana Raji Shofil Fuadi](https://maulworks.vercel.app).
 
 ## License
 
